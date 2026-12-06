@@ -12,7 +12,7 @@ namespace TriumphantResearch
         public TriumphantResearchMod(ModContentPack pack) : base(pack)
         {
             settings = GetSettings<TriumphantResearchSettings>();
-            new Harmony("TriumphantResearchMod").PatchAll();
+            new Harmony("TriumphantResearchMod").PatchAll(System.Reflection.Assembly.GetExecutingAssembly());
         }
 
         public override string SettingsCategory() => Content.Name;
